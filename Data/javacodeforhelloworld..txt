@@ -1,0 +1,38 @@
+Here's a simple "Hello World" program in Java:
+
+```java
+// Hello World Program in Java
+
+public class HelloWorld {
+    /**
+     * Main method is the entry point of the Java program.
+     * @param args command line arguments (not used in this example)
+     */
+    public static void main(String[] args) {
+        // Print "Hello, World!" to the console
+        System.out.println("Hello, World!");
+    }
+}
+```
+
+To compile and run this program, follow these steps:
+
+1. Save the code in a file with a `.java` extension, for example, `HelloWorld.java`.
+
+2. Open a terminal or command prompt and navigate to the directory where you saved the file.
+
+3. Compile the program using the `javac` command:
+   ```bash
+javac HelloWorld.java
+```
+
+4. This will create a `HelloWorld.class` file in the same directory.
+
+5. Run the program using the `java` command:
+   ```bash
+java HelloWorld
+```
+
+6. This will print "Hello, World!" to the console.
+
+Note: Ensure that you have Java installed on your system and the Java Development Kit (JDK) is properly configured.

@@ -1,0 +1,22 @@
+Here's a sample email for requesting sick leave:
+
+Subject: Request for Sick Leave - 15th January 2024
+
+From: Deepak [deepak@email.com](mailto:deepak@email.com)
+To: Naman Sir [naman.sir@email.com](mailto:naman.sir@email.com)
+CC: [Optional]
+
+Dear Naman Sir,
+
+I am writing to inform you that I have fallen ill and require a day's leave to attend to my health. Unfortunately, I have been experiencing a fever and need to take some time to recover.
+
+I apologize for any inconvenience this may cause and will ensure that my tasks are completed as soon as possible. I have made arrangements for my work to be covered during my absence and will respond to any urgent matters upon my return.
+
+I would greatly appreciate it if you could approve my sick leave request. Please let me know if there are any additional steps I need to take.
+
+Thank you for your understanding and support.
+
+Best regards,
+Deepak
+
+Note: Make sure to replace the email addresses and dates with your own information.

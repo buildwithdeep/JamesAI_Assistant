@@ -1,0 +1,49 @@
+Here's a simple Java program to check if a number is prime or not:
+
+```java
+import java.util.Scanner;
+
+public class PrimeNumberCheck {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Enter a number to check if it's prime:");
+        int number = scanner.nextInt();
+
+        if (isPrime(number)) {
+            System.out.println(number + " is a prime number.");
+        } else {
+            System.out.println(number + " is not a prime number.");
+        }
+        scanner.close();
+    }
+
+    /**
+     * Checks if a number is prime.
+     * @param number the number to check
+     * @return true if the number is prime, false otherwise
+     */
+    public static boolean isPrime(int number) {
+        if (number <= 1) {
+            return false;
+        }
+        for (int i = 2; i <= Math.sqrt(number); i++) {
+            if (number % i == 0) {
+                return false;
+            }
+        }
+        return true;
+    }
+}
+```
+
+Here's how the program works:
+
+1. The `main` method asks the user to enter a number.
+2. It then calls the `isPrime` method to check if the number is prime.
+3. The `isPrime` method checks if the number is less than or equal to 1. If it is, it returns `false` because numbers less than or equal to 1 are not prime.
+4. The method then loops from 2 to the square root of the number. If the number is divisible by any of these values, it returns `false`.
+5. If the number is not divisible by any of these values, it returns `true`, indicating that the number is prime.
+
+Note: This program uses the `Math.sqrt` method to calculate the square root of the number. This is an optimization to reduce the number of iterations in the loop.
+
+You can also use a different approach to check if a number is prime, such as using a sieve algorithm. However, for small numbers, the above approach should be sufficient.
